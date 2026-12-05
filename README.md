@@ -1,4 +1,4 @@
-# ECE 285 Project: How to control under unknown system dynamics?
+# ECE 285 Project: The Role of Data in Predictive Control
 
 # To Run the Notebook
 1. Clone the repository.
